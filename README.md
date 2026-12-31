@@ -1,21 +1,78 @@
-# 💫 About Me:
-somewhere between design and development.<br>building interfaces, exploring code, and experimenting with technology.<br>not everything needs a purpose to be interesting.
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=42&duration=3000&pause=1200&color=14161A&center=true&vCenter=true&width=520&height=70&lines=kszkov;designer+%26+developer;building+interfaces" alt="kszkov" />
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/kszkov) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/account.logs) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/karskovien) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@kszkov) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/kszkov) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:fiqriauriel321@gmail.com) 
+<p>
+somewhere between design and development.<br>
+building interfaces, exploring code, and experimenting with technology.<br>
+<i>not everything needs a purpose to be interesting.</i>
+</p>
 
-# 💻 Tech Stack:
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=kszkov&theme=graywhite&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=kszkov&theme=graywhite&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=kszkov&theme=graywhite&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/kszkov"><img src="https://img.shields.io/badge/Profile_views-kszkov-14161A?style=flat-square&logo=github&logoColor=white" alt="github"/></a>
+<img src="https://img.shields.io/badge/Design-%C3%97-white?style=flat-square&labelColor=14161A" alt="design"/>
+<img src="https://img.shields.io/badge/Code-%E2%9C%93-white?style=flat-square&labelColor=14161A" alt="code"/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=kszkov&theme=graywhite&no-frame=false&no-bg=false&margin-w=4)
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=light)
+<br>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Find me
+
+<div align="center">
+
+<a href="https://discord.gg/kszkov"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"/></a>
+<a href="https://instagram.com/account.logs"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://reddit.com/user/karskovien"><img src="https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit"/></a>
+<a href="https://tiktok.com/@kszkov"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"/></a>
+<a href="https://x.com/kszkov"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
+<a href="mailto:fiqriauriel321@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+
+</div>
+
+<br>
+
+## What I use
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+<img src="https://img.shields.io/badge/Firebase-FFA000?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/>
+<img src="https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white" alt="Lightroom"/>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva"/>
+<img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Steam-1B2838?style=flat-square&logo=steam&logoColor=white" alt="Steam"/>
+<img src="https://img.shields.io/badge/Portfolio-FF7139?style=flat-square&logo=firefox&logoColor=white" alt="Portfolio"/>
+
+</div>
+
+<br>
+
+## Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.shion.dev/api?username=kszkov&theme=default&hide_border=true&include_all_commits=true&count_private=true&bg_color=FFFFFF&title_color=14161A&icon_color=3D5AFE&text_color=6B7280" alt="stats"/>
+<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=kszkov&theme=default&hide_border=true&layout=compact&bg_color=FFFFFF&title_color=14161A&text_color=6B7280" alt="top languages"/>
+
+<img src="https://streak-stats.demolab.com/?user=kszkov&theme=default&hide_border=true&background=FFFFFF&ring=3D5AFE&fire=3D5AFE&currStreakLabel=14161A" alt="streak"/>
+
+</div>
+
+<br>
+
+## Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=kszkov&theme=flat&no-frame=true&no-bg=true&row=1&margin-w=8" alt="trophies"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light" alt="quote"/>
+
+</div>
