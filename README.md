@@ -1,66 +1,73 @@
 
-<div align="center">
+<div align="left">
 
 # kszkov
 
-`DESIGN` &nbsp; / &nbsp; `DEVELOPMENT` &nbsp; / &nbsp; `EXPERIMENTS`
+`DESIGN` / `DEVELOPMENT` / `EXPERIMENTS`
 
-**Somewhere between design and development.**
+Somewhere between design and development.
 
-Building interfaces, exploring code, and experimenting with technology.  
-Not everything needs a purpose to be interesting.
-
-</div>
-
----
-
-### <sub>01 / ELSEWHERE</sub>
-
-<div align="center">
-
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/kszkov)
-[![Instagram](https://img.shields.io/badge/Instagram-C45B79?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/account.logs)
-[![Reddit](https://img.shields.io/badge/Reddit-FF6847?style=flat-square&logo=reddit&logoColor=white)](https://reddit.com/user/karskovien)
-[![TikTok](https://img.shields.io/badge/TikTok-252D35?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@kszkov)
-[![X](https://img.shields.io/badge/X-252D35?style=flat-square&logo=x&logoColor=white)](https://x.com/kszkov)
-[![Email](https://img.shields.io/badge/Email-D66B5E?style=flat-square&logo=gmail&logoColor=white)](mailto:fiqriauriel321@gmail.com)
+Building interfaces, exploring code, and experimenting with technology. Not everything needs a purpose to be interesting.
 
 </div>
 
 ---
 
-### <sub>02 / TOOLKIT</sub>
+<table>
+<tr>
+<td width="55%" valign="top">
 
-<div align="center">
+### 01 — About
 
-<img src="https://skillicons.dev/icons?i=rust,vercel,firebase,github&theme=dark" />
+Currently exploring the space between visual design and software development.
 
-<br/><br/>
+Interested in interfaces, digital experiences, creative tools, and the occasional experiment.
 
-<img src="https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" />
-<img src="https://img.shields.io/badge/Steam-171A21?style=flat-square&logo=steam&logoColor=white" />
+</td>
+<td width="45%" valign="top">
 
-</div>
+### 02 — Elsewhere
 
----
+[Discord](https://discord.gg/kszkov) · [Instagram](https://instagram.com/account.logs)
 
-### <sub>03 / GITHUB ACTIVITY</sub>
+[Reddit](https://reddit.com/user/karskovien) · [TikTok](https://tiktok.com/@kszkov)
 
-<div align="center">
+[X](https://x.com/kszkov) · [Email](mailto:fiqriauriel321@gmail.com)
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=kszkov&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=66CFC6&icon_color=C0DC77&text_color=C9D1D9&ring_color=66CFC6" />
-
-<img width="100%" src="https://streak-stats.demolab.com/?user=kszkov&theme=transparent&hide_border=true&ring=66CFC6&fire=C0DC77&currStreakLabel=66CFC6&sideLabels=91A9AD&dates=82949B" />
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kszkov&layout=compact&theme=transparent&hide_border=true&title_color=66CFC6&text_color=C9D1D9" />
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
+### 03 — Tools & Technologies
+
+<p align="left">
+<a href="https://www.rust-lang.org/"><img src="https://cdn.simpleicons.org/rust/CE422B" height="30" alt="Rust" /></a>&nbsp;&nbsp;
+<a href="https://vercel.com/"><img src="https://cdn.simpleicons.org/vercel/FFFFFF" height="30" alt="Vercel" /></a>&nbsp;&nbsp;
+<a href="https://firebase.google.com/"><img src="https://cdn.simpleicons.org/firebase/FFCA28" height="30" alt="Firebase" /></a>&nbsp;&nbsp;
+<a href="https://www.adobe.com/products/photoshop-lightroom.html"><img src="https://cdn.simpleicons.org/adobelightroom/31A8FF" height="30" alt="Lightroom" /></a>&nbsp;&nbsp;
+<a href="https://www.canva.com/"><img src="https://cdn.simpleicons.org/canva/00C4CC" height="30" alt="Canva" /></a>&nbsp;&nbsp;
+<a href="https://github.com/"><img src="https://cdn.simpleicons.org/github/FFFFFF" height="30" alt="GitHub" /></a>&nbsp;&nbsp;
+<a href="https://store.steampowered.com/"><img src="https://cdn.simpleicons.org/steam/FFFFFF" height="30" alt="Steam" /></a>
+</p>
+
+<sub>Development · Deployment · Creative software · Digital platforms</sub>
+
+---
+
+### 04 — Selected Repositories
+
+| Project | Description |
+|:--|:--|
+| [kszkov](https://github.com/kszkov/kszkov) | Personal profile and experiments |
+| [daily-heartbeat](https://github.com/kszkov/daily-heartbeat) | GitHub Actions experiment |
+| [0.3cam](https://github.com/kszkov/0.3cam) | Camera-related project |
+
+---
+
 <div align="center">
 
-<sub>kszkov · a small corner for things in progress.</sub>
+<sub>kszkov — a small corner of the internet.</sub>
 
 </div>
